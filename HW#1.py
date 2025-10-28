@@ -1,0 +1,1 @@
+print("Im adar \nIm 14 years old \nI live in Ein hamifrats \nI like to spend time with my cat \nIm intrested in game devolopment ")
